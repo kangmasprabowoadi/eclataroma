@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pembayaran ÉclatAroma</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d44211",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221510",
+                        "charcoal": "#2D2D2D",
+                        "cream": "#F9F7F2"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-cream dark:bg-background-dark font-display text-charcoal dark:text-gray-100">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-gray-200 dark:border-gray-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="mx-auto flex max-w-[1440px] items-center justify-between px-6 py-4 lg:px-20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">local_fire_department</span>
+<h1 class="text-xl font-bold tracking-tight text-charcoal dark:text-white uppercase">ÉclatAroma</h1>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Produk</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Cerita Kami</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Ulasan</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Kontak</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="flex items-center text-charcoal dark:text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="relative flex items-center text-charcoal dark:text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] text-white">2</span>
+</button>
+<div class="h-8 w-8 overflow-hidden rounded-full bg-gray-200">
+<img alt="User Profile" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDX0gjB3r38bYVSedJ1SaUxEJdRx_1W2l2OlYc5qlYL2Gc4WmPFowo0XPwNkXPvQC8W8fl-yS4raYFATAEzxQnzXivnwblHqyLGui7OhhCQNXLaMaE8dVw2rgXYcKKAZ99dqdBQM1BpUMraa7onubC4ZPCqmy7IfNSJ2Ern92INNLfVInRHz7WRhPnRoerZFANGcPHQ8oy1vmSx3ysQ95BqDakqtMyfJgwCwGavc7RJNibPN1sTZJtDJhNjn9LiMcVoyjfNWbd40u3"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 mx-auto w-full max-w-[1440px] px-6 py-12 lg:px-20">
+<h2 class="text-3xl font-bold mb-10 text-center md:text-left">Pembayaran</h2>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<div class="lg:col-span-7 space-y-12">
+<section>
+<h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">local_shipping</span>
+                            Informasi Pengiriman
+                        </h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="md:col-span-2">
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Nama Lengkap</label>
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-700 dark:bg-charcoal/50 focus:border-primary focus:ring-primary py-3 px-4" placeholder="Masukkan nama lengkap Anda" type="text"/>
+</div>
+<div class="md:col-span-2">
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Alamat Lengkap</label>
+<textarea class="w-full rounded-lg border-gray-300 dark:border-gray-700 dark:bg-charcoal/50 focus:border-primary focus:ring-primary py-3 px-4" placeholder="Nama jalan, nomor rumah, RT/RW, Kecamatan" rows="3"></textarea>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Kota</label>
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-700 dark:bg-charcoal/50 focus:border-primary focus:ring-primary py-3 px-4" placeholder="Contoh: Jakarta Selatan" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Kode Pos</label>
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-700 dark:bg-charcoal/50 focus:border-primary focus:ring-primary py-3 px-4" placeholder="Contoh: 12345" type="text"/>
+</div>
+</div>
+</section>
+<section>
+<h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">payments</span>
+                            Metode Pembayaran
+                        </h3>
+<div class="space-y-4">
+<label class="flex items-center justify-between p-4 border rounded-xl cursor-pointer transition-all hover:border-primary group border-gray-300 dark:border-gray-700">
+<div class="flex items-center gap-4">
+<input checked="" class="text-primary focus:ring-primary" name="payment" type="radio"/>
+<div>
+<p class="font-bold text-sm">Transfer Bank</p>
+<p class="text-xs text-gray-500">BCA, Mandiri, BNI, BRI</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-gray-400">account_balance</span>
+</label>
+<label class="flex items-center justify-between p-4 border rounded-xl cursor-pointer transition-all hover:border-primary group border-gray-300 dark:border-gray-700">
+<div class="flex items-center gap-4">
+<input class="text-primary focus:ring-primary" name="payment" type="radio"/>
+<div>
+<p class="font-bold text-sm">Kartu Kredit</p>
+<p class="text-xs text-gray-500">Visa, Mastercard, JCB</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-gray-400">credit_card</span>
+</label>
+<label class="flex items-center justify-between p-4 border rounded-xl cursor-pointer transition-all hover:border-primary group border-gray-300 dark:border-gray-700">
+<div class="flex items-center gap-4">
+<input class="text-primary focus:ring-primary" name="payment" type="radio"/>
+<div>
+<p class="font-bold text-sm">E-wallet</p>
+<p class="text-xs text-gray-500">GoPay, OVO, ShopeePay, Dana</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-gray-400">account_balance_wallet</span>
+</label>
+</div>
+</section>
+</div>
+<div class="lg:col-span-5">
+<div class="sticky top-32 bg-white dark:bg-charcoal rounded-2xl p-8 shadow-sm border border-gray-100 dark:border-gray-800">
+<h3 class="text-xl font-bold mb-6">Ringkasan Pesanan</h3>
+<div class="space-y-6 mb-8">
+<div class="flex gap-4">
+<div class="h-20 w-16 overflow-hidden rounded-lg bg-gray-100 flex-shrink-0">
+<img alt="Midnight Jasmine" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZl5IgMSl0lKjpmpRJFjvqqICUTgaTMg9NW22BrBKlAXWdT8Ly837STHKDMALsHysWRjSH5bDWrSJKcFj4cUekVnKqrHOeS6Yc4GSbTGJ9K5ELRbWVZyWAHoDDJJA4ZRjpplBvuosRlLfK7KtOESYgHRAVTO2hBGDEtJKPMZv5yFbgjHwhbOklBCtYKxPQioE1cMrpY6QyTho5EPRM-Re_MLxVWbsBYMnexb2zarXMsPsJhkXT_lnQ3VFPQ3uuiQpkQh_Zpm_L78X1"/>
+</div>
+<div class="flex-1">
+<h4 class="text-sm font-bold">Midnight Jasmine</h4>
+<p class="text-xs text-gray-500 dark:text-gray-400">Jumlah: 1</p>
+<p class="text-sm font-bold mt-1 text-primary">Rp 499.000</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="h-20 w-16 overflow-hidden rounded-lg bg-gray-100 flex-shrink-0">
+<img alt="Cedarwood Mist" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDK50tveL-2dwOKyUkrIwmssYbekIRgmVG8dIJe0n1l9DWFdERI82co2avcixWqH0T1ZQmZWzzheL0BaDK3-Kr49XrcmR0sAvkFOcxCwLKwweC-hNfojEEbUAvueGS8oSW3fVdHeZbgEptlV931ZoYIZfyJxdReM__4HBhg8GQfirwC1y508rF-hAdRcUtGq5J6Hlsd4O0UbclbMVFU0HWWH43Qi_1CDECiPHq4KlmBOcyDurg0MUQzUAD-RU_qh4JGI4o9iOQOIVMt"/>
+</div>
+<div class="flex-1">
+<h4 class="text-sm font-bold">Cedarwood Mist</h4>
+<p class="text-xs text-gray-500 dark:text-gray-400">Jumlah: 1</p>
+<p class="text-sm font-bold mt-1 text-primary">Rp 529.000</p>
+</div>
+</div>
+</div>
+<div class="space-y-3 border-t border-gray-100 dark:border-gray-800 pt-6 mb-8">
+<div class="flex justify-between text-sm">
+<span class="text-gray-600 dark:text-gray-400">Subtotal</span>
+<span class="font-medium">Rp 1.028.000</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-gray-600 dark:text-gray-400">Biaya Pengiriman</span>
+<span class="font-medium">Rp 25.000</span>
+</div>
+<div class="flex justify-between text-lg font-bold border-t border-gray-100 dark:border-gray-800 pt-3 mt-3">
+<span>Total Akhir</span>
+<span class="text-primary">Rp 1.053.000</span>
+</div>
+</div>
+<button class="w-full rounded-lg bg-primary py-4 text-center font-bold text-white transition-all hover:scale-[1.02] active:scale-95 shadow-lg shadow-primary/20 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">lock</span>
+                            Bayar Sekarang
+                        </button>
+<p class="text-center text-[10px] text-gray-400 mt-4 flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-xs">verified_user</span>
+                            Pembayaran Aman &amp; Terenkripsi
+                        </p>
+</div>
+</div>
+</div>
+</main>
+<footer class="border-t border-gray-200 dark:border-gray-800 bg-background-light dark:bg-background-dark py-16">
+<div class="mx-auto max-w-[1440px] px-6 lg:px-20">
+<div class="grid grid-cols-1 gap-12 lg:grid-cols-4">
+<div class="lg:col-span-1">
+<div class="mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">local_fire_department</span>
+<h1 class="text-xl font-bold tracking-tight uppercase">ÉclatAroma</h1>
+</div>
+<p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                            Menciptakan suasana melalui aroma. Misi kami adalah menerangi setiap rumah dengan kualitas artisanal dan kemewahan yang sadar lingkungan.
+                        </p>
+<div class="mt-6 flex gap-4">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+</div>
+</div>
+<div class="lg:col-span-2 lg:px-12">
+<h5 class="mb-6 text-sm font-bold uppercase tracking-widest">Bergabunglah</h5>
+<p class="mb-6 text-sm text-gray-600 dark:text-gray-400">Jadilah yang pertama mendengar tentang peluncuran aroma baru dan koleksi eksklusif.</p>
+<form class="flex w-full gap-2">
+<input class="w-full rounded-lg border-gray-300 bg-transparent py-3 px-4 text-sm focus:border-primary focus:ring-primary dark:border-gray-700" placeholder="Alamat email Anda" type="email"/>
+<button class="rounded-lg bg-charcoal px-6 py-3 text-sm font-bold text-white dark:bg-white dark:text-charcoal transition-colors hover:bg-primary dark:hover:bg-primary dark:hover:text-white" type="submit">
+                                Langganan
+                            </button>
+</form>
+</div>
+<div class="grid grid-cols-2 gap-8 lg:col-span-1">
+<div>
+<h5 class="mb-6 text-sm font-bold uppercase tracking-widest">Belanja</h5>
+<ul class="space-y-4 text-sm text-gray-600 dark:text-gray-400">
+<li><a class="hover:text-primary" href="#">Semua Lilin</a></li>
+<li><a class="hover:text-primary" href="#">Penyebar Aroma</a></li>
+<li><a class="hover:text-primary" href="#">Set Hadiah</a></li>
+<li><a class="hover:text-primary" href="#">Produk Terbaru</a></li>
+</ul>
+</div>
+<div>
+<h5 class="mb-6 text-sm font-bold uppercase tracking-widest">Dukungan</h5>
+<ul class="space-y-4 text-sm text-gray-600 dark:text-gray-400">
+<li><a class="hover:text-primary" href="#">Pengiriman</a></li>
+<li><a class="hover:text-primary" href="#">Pengembalian</a></li>
+<li><a class="hover:text-primary" href="#">Grosir</a></li>
+<li><a class="hover:text-primary" href="#">Privasi</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mt-16 border-t border-gray-200 dark:border-gray-800 pt-8 text-center text-xs text-gray-400">
+<p>© 2024 ÉclatAroma. Hak cipta dilindungi undang-undang. Dirancang untuk hunian yang canggih.</p>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>

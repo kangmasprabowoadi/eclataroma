@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kontak ÉclatAroma</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d44211",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221510",
+                        "charcoal": "#2D2D2D",
+                        "cream": "#F9F7F2"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-charcoal dark:text-gray-100">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-gray-200 dark:border-gray-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="mx-auto flex max-w-[1440px] items-center justify-between px-6 py-4 lg:px-20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">local_fire_department</span>
+<h1 class="text-xl font-bold tracking-tight text-charcoal dark:text-white uppercase">ÉclatAroma</h1>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="../éclataroma_home_page_4/code.html">Beranda</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="../éclataroma_home_page_3/code.html">Produk</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="../éclataroma_home_page_1/code.html">Keranjang</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Cerita Kami</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Ulasan</a>
+<a class="text-sm font-medium text-primary transition-colors" href="#">Kontak</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="flex items-center text-charcoal dark:text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="relative flex items-center text-charcoal dark:text-white hover:text-primary transition-colors" onclick="window.location.href='../éclataroma_home_page_1/code.html'">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] text-white cart-count">0</span>
+</button>
+<div class="h-8 w-8 overflow-hidden rounded-full bg-gray-200" data-alt="User profile avatar placeholder">
+<img alt="User Profile" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDX0gjB3r38bYVSedJ1SaUxEJdRx_1W2l2OlYc5qlYL2Gc4WmPFowo0XPwNkXPvQC8W8fl-yS4raYFATAEzxQnzXivnwblHqyLGui7OhhCQNXLaMaE8dVw2rgXYcKKAZ99dqdBQM1BpUMraa7onubC4ZPCqmy7IfNSJ2Ern92INNLfVInRHz7WRhPnRoerZFANGcPHQ8oy1vmSx3ysQ95BqDakqtMyfJgwCwGavc7RJNibPN1sTZJtDJhNjn9LiMcVoyjfNWbd40u3"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="mx-auto max-w-[1440px] px-6 py-16 lg:px-20 lg:py-24">
+<div class="mb-16 text-center">
+<h2 class="text-4xl font-extrabold tracking-tight text-charcoal dark:text-white md:text-5xl">Hubungi Kami</h2>
+<p class="mt-6 mx-auto max-w-2xl text-lg font-light text-gray-600 dark:text-gray-400">
+                        Kami senang mendengar dari Anda. Apakah itu pertanyaan tentang produk kami atau hanya sekadar menyapa, tim kami siap membantu.
+                    </p>
+</div>
+<div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+<div class="flex flex-col items-center rounded-2xl bg-cream dark:bg-gray-800/50 p-10 text-center">
+<span class="material-symbols-outlined mb-4 text-3xl text-primary">location_on</span>
+<h3 class="mb-2 text-lg font-bold">Alamat Kantor</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Jl. Senopati No. 12,<br/>Jakarta Selatan, Indonesia</p>
+</div>
+<div class="flex flex-col items-center rounded-2xl bg-cream dark:bg-gray-800/50 p-10 text-center">
+<span class="material-symbols-outlined mb-4 text-3xl text-primary">mail</span>
+<h3 class="mb-2 text-lg font-bold">Email</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">halo@eclataroma.com</p>
+</div>
+<div class="flex flex-col items-center rounded-2xl bg-cream dark:bg-gray-800/50 p-10 text-center">
+<span class="material-symbols-outlined mb-4 text-3xl text-primary">phone</span>
+<h3 class="mb-2 text-lg font-bold">Telepon</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">+62 21 555 1234</p>
+</div>
+</div>
+</section>
+<section class="bg-cream/50 dark:bg-background-dark/30 py-24">
+<div class="mx-auto max-w-[1440px] px-6 lg:px-20">
+<div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
+<div>
+<h3 class="mb-6 text-3xl font-bold">Jam Operasional Toko</h3>
+<div class="space-y-4">
+<div class="flex justify-between border-b border-gray-200 dark:border-gray-800 pb-2">
+<span class="font-medium">Senin - Jumat</span>
+<span class="text-gray-600 dark:text-gray-400">09:00 - 18:00</span>
+</div>
+<div class="flex justify-between border-b border-gray-200 dark:border-gray-800 pb-2">
+<span class="font-medium">Sabtu</span>
+<span class="text-gray-600 dark:text-gray-400">10:00 - 15:00</span>
+</div>
+<div class="flex justify-between pb-2">
+<span class="font-medium">Minggu &amp; Hari Libur</span>
+<span class="text-primary font-semibold">Tutup</span>
+</div>
+</div>
+<p class="mt-8 text-sm text-gray-500 italic">
+                                *Waktu operasional dapat berubah selama hari libur nasional.
+                            </p>
+</div>
+<div class="relative h-[400px] overflow-hidden rounded-2xl grayscale hover:grayscale-0 transition-all duration-700 bg-gray-200 dark:bg-gray-800 shadow-sm border border-gray-200 dark:border-gray-800">
+<img alt="Map Location" class="h-full w-full object-cover opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhqiJYecMpMj674WbSdmRGH8b96yfXQNPEZayacMevvPFZh-5rbID1mMGo37rRy6Du6drIyCHowJ3hZoSEtx4z4u2TNUeNI8pATJ-E0KO_5wy4ddjR7_BJt2HHQG1tYBRbmjzAdDcHKHW__7TQv97y8_KHpG9mbb3iXVsk5RtVXUNLADLC2O7Qogxrp_N0lrO9Gb_nbkRGVgoHORQZFjzDKShWlOUkEcjowvGVhQsar3VTfXellxr9fZOnwN43_dtScPhQdoCbBLb5"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-white/90 dark:bg-charcoal/90 px-6 py-3 rounded-full shadow-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<span class="text-sm font-bold">ÉclatAroma Senopati</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="mx-auto max-w-[1440px] px-6 py-24 lg:px-20">
+<div class="mx-auto max-w-3xl">
+<div class="mb-12 text-center">
+<h3 class="text-3xl font-bold">Kirim Pesan</h3>
+<p class="mt-4 text-gray-600 dark:text-gray-400">Punya pertanyaan spesifik? Gunakan formulir di bawah ini dan kami akan membalas dalam waktu 24 jam.</p>
+</div>
+<form class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold uppercase tracking-wider text-gray-700 dark:text-gray-300" for="nama">Nama</label>
+<input class="w-full rounded-lg border-gray-200 bg-white dark:bg-gray-800 dark:border-gray-700 py-3 px-4 text-sm focus:border-primary focus:ring-primary" id="nama" placeholder="Masukkan nama Anda" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold uppercase tracking-wider text-gray-700 dark:text-gray-300" for="email">Email</label>
+<input class="w-full rounded-lg border-gray-200 bg-white dark:bg-gray-800 dark:border-gray-700 py-3 px-4 text-sm focus:border-primary focus:ring-primary" id="email" placeholder="nama@email.com" type="email"/>
+</div>
+<div class="flex flex-col gap-2 sm:col-span-2">
+<label class="text-sm font-bold uppercase tracking-wider text-gray-700 dark:text-gray-300" for="pesan">Pesan</label>
+<textarea class="w-full rounded-lg border-gray-200 bg-white dark:bg-gray-800 dark:border-gray-700 py-3 px-4 text-sm focus:border-primary focus:ring-primary" id="pesan" placeholder="Tuliskan pesan Anda di sini..." rows="5"></textarea>
+</div>
+<div class="sm:col-span-2">
+<button class="w-full rounded-lg bg-charcoal dark:bg-white px-8 py-4 text-base font-bold text-white dark:text-charcoal transition-all hover:bg-primary dark:hover:bg-primary dark:hover:text-white shadow-lg active:scale-[0.98]" type="submit">
+                                Kirim Pesan
+                            </button>
+</div>
+</form>
+</div>
+</section>
+</main>
+<footer class="border-t border-gray-200 dark:border-gray-800 bg-background-light dark:bg-background-dark py-16">
+<div class="mx-auto max-w-[1440px] px-6 lg:px-20">
+<div class="grid grid-cols-1 gap-12 lg:grid-cols-4">
+<div class="lg:col-span-1">
+<div class="mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">local_fire_department</span>
+<h1 class="text-xl font-bold tracking-tight uppercase">ÉclatAroma</h1>
+</div>
+<p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                            Menciptakan suasana melalui aroma. Misi kami adalah menerangi setiap rumah dengan kualitas artisanal dan kemewahan yang sadar lingkungan.
+                        </p>
+<div class="mt-6 flex gap-4">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+</div>
+</div>
+<div class="lg:col-span-2 lg:px-12">
+<h5 class="mb-6 text-sm font-bold uppercase tracking-widest">Bergabunglah</h5>
+<p class="mb-6 text-sm text-gray-600 dark:text-gray-400">Jadilah yang pertama mendengar tentang peluncuran aroma baru dan koleksi eksklusif.</p>
+<form class="flex w-full gap-2">
+<input class="w-full rounded-lg border-gray-300 bg-transparent py-3 px-4 text-sm focus:border-primary focus:ring-primary dark:border-gray-700" placeholder="Alamat email Anda" type="email"/>
+<button class="rounded-lg bg-charcoal px-6 py-3 text-sm font-bold text-white dark:bg-white dark:text-charcoal transition-colors hover:bg-primary dark:hover:bg-primary dark:hover:text-white" type="submit">
+                                Langganan
+                            </button>
+</form>
+</div>
+<div class="grid grid-cols-2 gap-8 lg:col-span-1">
+<div>
+<h5 class="mb-6 text-sm font-bold uppercase tracking-widest">Belanja</h5>
+<ul class="space-y-4 text-sm text-gray-600 dark:text-gray-400">
+<li><a class="hover:text-primary" href="#">Semua Lilin</a></li>
+<li><a class="hover:text-primary" href="#">Penyebar Aroma</a></li>
+<li><a class="hover:text-primary" href="#">Set Hadiah</a></li>
+<li><a class="hover:text-primary" href="#">Produk Terbaru</a></li>
+</ul>
+</div>
+<div>
+<h5 class="mb-6 text-sm font-bold uppercase tracking-widest">Dukungan</h5>
+<ul class="space-y-4 text-sm text-gray-600 dark:text-gray-400">
+<li><a class="hover:text-primary" href="#">Pengiriman</a></li>
+<li><a class="hover:text-primary" href="#">Pengembalian</a></li>
+<li><a class="hover:text-primary" href="#">Grosir</a></li>
+<li><a class="hover:text-primary" href="#">Privasi</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mt-16 border-t border-gray-200 dark:border-gray-800 pt-8 text-center text-xs text-gray-400">
+<p>© 2024 ÉclatAroma. Hak cipta dilindungi undang-undang. Dirancang untuk hunian yang canggih.</p>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>

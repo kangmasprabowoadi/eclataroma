@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Keranjang Belanja ÉclatAroma</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="../assets/styles.css" rel="stylesheet"/>
+<script src="../assets/script.js" defer></script>
+</head>
+<body class="font-display">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-gray-200 bg-cream/80 backdrop-blur-md">
+<div class="mx-auto flex max-w-[1440px] items-center justify-between px-6 py-4 lg:px-20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">local_fire_department</span>
+<h1 class="text-xl font-bold tracking-tight text-charcoal uppercase">ÉclatAroma</h1>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="../éclataroma_home_page_4/code.html">Beranda</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="../éclataroma_home_page_3/code.html">Produk</a>
+<a class="text-sm font-medium text-primary" href="#">Keranjang</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Cerita Kami</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Ulasan</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="../éclataroma_home_page_2/code.html">Kontak</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="flex items-center text-charcoal hover:text-primary transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="relative flex items-center text-charcoal hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-primary">shopping_bag</span>
+<span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] text-white cart-count">0</span>
+</button>
+<div class="h-8 w-8 overflow-hidden rounded-full bg-gray-200">
+<img alt="User Profile" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDX0gjB3r38bYVSedJ1SaUxEJdRx_1W2l2OlYc5qlYL2Gc4WmPFowo0XPwNkXPvQC8W8fl-yS4raYFATAEzxQnzXivnwblHqyLGui7OhhCQNXLaMaE8dVw2rgXYcKKAZ99dqdBQM1BpUMraa7onubC4ZPCqmy7IfNSJ2Ern92INNLfVInRHz7WRhPnRoerZFANGcPHQ8oy1vmSx3ysQ95BqDakqtMyfJgwCwGavc7RJNibPN1sTZJtDJhNjn9LiMcVoyjfNWbd40u3"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="mx-auto max-w-[1440px] px-6 pt-12 pb-24 lg:px-20">
+<div class="mb-12">
+<h2 class="text-3xl font-bold tracking-tight md:text-4xl">Keranjang Belanja</h2>
+<p class="mt-2 text-gray-500">Anda memiliki 2 item di keranjang Anda.</p>
+</div>
+<div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+<div class="lg:col-span-2">
+<div class="w-full">
+<div class="hidden border-b border-gray-200 pb-4 md:grid md:grid-cols-12 md:gap-4">
+<div class="md:col-span-6 text-xs font-bold uppercase tracking-widest text-gray-400">Produk</div>
+<div class="md:col-span-2 text-center text-xs font-bold uppercase tracking-widest text-gray-400">Harga</div>
+<div class="md:col-span-2 text-center text-xs font-bold uppercase tracking-widest text-gray-400">Kuantitas</div>
+<div class="md:col-span-2 text-right text-xs font-bold uppercase tracking-widest text-gray-400">Total</div>
+</div>
+<div class="w-full">
+<div class="hidden border-b border-gray-200 pb-4 md:grid md:grid-cols-12 md:gap-4">
+<div class="md:col-span-6 text-xs font-bold uppercase tracking-widest text-gray-400">Produk</div>
+<div class="md:col-span-2 text-center text-xs font-bold uppercase tracking-widest text-gray-400">Harga</div>
+<div class="md:col-span-2 text-center text-xs font-bold uppercase tracking-widest text-gray-400">Kuantitas</div>
+<div class="md:col-span-2 text-right text-xs font-bold uppercase tracking-widest text-gray-400">Total</div>
+</div>
+<div class="cart-items">
+<!-- Cart items will be populated by JavaScript -->
+</div>
+</div>
+<div class="grid grid-cols-1 border-b border-gray-100 py-8 md:grid-cols-12 md:items-center md:gap-4">
+<div class="flex items-center gap-6 md:col-span-6">
+<div class="h-24 w-20 flex-shrink-0 overflow-hidden rounded-lg bg-gray-100">
+<img alt="Cedarwood Mist" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDK50tveL-2dwOKyUkrIwmssYbekIRgmVG8dIJe0n1l9DWFdERI82co2avcixWqH0T1ZQmZWzzheL0BaDK3-Kr49XrcmR0sAvkFOcxCwLKwweC-hNfojEEbUAvueGS8oSW3fVdHeZbgEptlV931ZoYIZfyJxdReM__4HBhg8GQfirwC1y508rF-hAdRcUtGq5J6Hlsd4O0UbclbMVFU0HWWH43Qi_1CDECiPHq4KlmBOcyDurg0MUQzUAD-RU_qh4JGI4o9iOQOIVMt"/>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-bold text-charcoal">Cedarwood Mist</h3>
+<p class="text-sm text-gray-500 italic">250g • Hand-poured</p>
+<button class="mt-2 flex items-center gap-1 text-xs text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm">delete</span> Hapus
+                                    </button>
+</div>
+</div>
+<div class="mt-4 flex items-center justify-between md:mt-0 md:col-span-2 md:block md:text-center">
+<span class="text-xs font-bold uppercase tracking-widest text-gray-400 md:hidden">Harga</span>
+<span class="font-medium">Rp 510.000</span>
+</div>
+<div class="mt-4 flex items-center justify-between md:mt-0 md:col-span-2 md:flex md:justify-center">
+<span class="text-xs font-bold uppercase tracking-widest text-gray-400 md:hidden">Kuantitas</span>
+<div class="flex h-10 w-24 items-center justify-between rounded-lg border border-gray-200 px-2">
+<button class="text-gray-400 hover:text-charcoal"><span class="material-symbols-outlined text-sm">remove</span></button>
+<span class="text-sm font-medium">1</span>
+<button class="text-gray-400 hover:text-charcoal"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+</div>
+<div class="mt-4 flex items-center justify-between md:mt-0 md:col-span-2 md:block md:text-right">
+<span class="text-xs font-bold uppercase tracking-widest text-gray-400 md:hidden">Total</span>
+<span class="font-bold text-primary">Rp 510.000</span>
+</div>
+</div>
+<div class="mt-8 flex items-center gap-2">
+<a class="flex items-center gap-2 text-sm font-medium text-gray-500 hover:text-primary transition-colors" href="../éclataroma_home_page_3/code.html">
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+                                Kembali Berbelanja
+                            </a>
+</div>
+</div>
+</div>
+<div class="lg:col-span-1">
+<div class="rounded-xl bg-white p-8 shadow-sm ring-1 ring-gray-200/50">
+<h3 class="mb-6 text-lg font-bold">Ringkasan Belanja</h3>
+<div class="space-y-4">
+<div class="flex justify-between text-sm">
+<span class="text-gray-500">Subtotal</span>
+<span class="font-medium">Rp 990.000</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-gray-500">Estimasi Pengiriman</span>
+<span class="font-medium">Rp 25.000</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-gray-500">Diskon</span>
+<span class="font-medium text-green-600">- Rp 0</span>
+</div>
+<div class="my-6 border-t border-gray-100 pt-6">
+<div class="flex items-end justify-between">
+<div>
+<p class="text-xs font-bold uppercase tracking-widest text-gray-400">Total Akhir</p>
+<p class="text-2xl font-bold text-charcoal">Rp 1.015.000</p>
+</div>
+</div>
+</div>
+<div class="space-y-3">
+<button class="w-full rounded-lg bg-charcoal py-4 text-sm font-bold text-white transition-colors hover:bg-black" onclick="window.location.href='../éclataroma_home_page_5/code.html'">
+                                    Lanjutkan ke Pembayaran
+                                </button>
+<div class="flex items-center justify-center gap-2 pt-4">
+<span class="material-symbols-outlined text-gray-400 text-sm">lock</span>
+<span class="text-[10px] uppercase tracking-widest text-gray-400 font-bold">Pembayaran Aman &amp; Terenkripsi</span>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-gray-100">
+<p class="mb-3 text-xs font-bold uppercase tracking-widest text-gray-400">Punya Kode Promo?</p>
+<div class="flex gap-2">
+<input class="flex-1 rounded-lg border-gray-200 bg-gray-50 text-sm focus:border-primary focus:ring-0" placeholder="Masukkan kode" type="text"/>
+<button class="rounded-lg border border-charcoal px-4 py-2 text-xs font-bold uppercase tracking-tight hover:bg-charcoal hover:text-white transition-all">Gunakan</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-gray-200 bg-cream py-16">
+<div class="mx-auto max-w-[1440px] px-6 lg:px-20">
+<div class="grid grid-cols-1 gap-12 lg:grid-cols-4">
+<div class="lg:col-span-1">
+<div class="mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">local_fire_department</span>
+<h1 class="text-xl font-bold tracking-tight uppercase text-charcoal">ÉclatAroma</h1>
+</div>
+<p class="text-sm leading-relaxed text-gray-600">
+                        Menciptakan suasana melalui aroma. Misi kami adalah menerangi setiap rumah dengan kualitas artisanal dan kemewahan yang sadar lingkungan.
+                    </p>
+<div class="mt-6 flex gap-4">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+</div>
+</div>
+<div class="lg:col-span-2 lg:px-12">
+<h5 class="mb-6 text-sm font-bold uppercase tracking-widest">Bergabunglah</h5>
+<p class="mb-6 text-sm text-gray-600">Jadilah yang pertama mendengar tentang peluncuran aroma baru dan koleksi eksklusif.</p>
+<form class="flex w-full gap-2">
+<input class="w-full rounded-lg border-gray-300 bg-transparent py-3 px-4 text-sm focus:border-primary focus:ring-primary" placeholder="Alamat email Anda" type="email"/>
+<button class="rounded-lg bg-charcoal px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-primary" type="submit">
+                            Langganan
+                        </button>
+</form>
+</div>
+<div class="grid grid-cols-2 gap-8 lg:col-span-1">
+<div>
+<h5 class="mb-6 text-sm font-bold uppercase tracking-widest">Belanja</h5>
+<ul class="space-y-4 text-sm text-gray-600">
+<li><a class="hover:text-primary" href="#">Semua Lilin</a></li>
+<li><a class="hover:text-primary" href="#">Penyebar Aroma</a></li>
+<li><a class="hover:text-primary" href="#">Set Hadiah</a></li>
+<li><a class="hover:text-primary" href="#">Produk Terbaru</a></li>
+</ul>
+</div>
+<div>
+<h5 class="mb-6 text-sm font-bold uppercase tracking-widest">Dukungan</h5>
+<ul class="space-y-4 text-sm text-gray-600">
+<li><a class="hover:text-primary" href="#">Pengiriman</a></li>
+<li><a class="hover:text-primary" href="#">Pengembalian</a></li>
+<li><a class="hover:text-primary" href="#">Grosir</a></li>
+<li><a class="hover:text-primary" href="#">Privasi</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mt-16 border-t border-gray-200 pt-8 text-center text-xs text-gray-400">
+<p>© 2024 ÉclatAroma. Hak cipta dilindungi undang-undang. Dirancang untuk hunian yang canggih.</p>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>
